@@ -1,0 +1,3 @@
+Key sounds cut from "Keyboard Soundpack #1 [Typing and Single Keystrokes]" by unicaegames,
+https://opengameart.org/content/keyboard-soundpack-1-typing-and-single-keystrokes - license CC0.
+Files used: Single Keys/keypress-006, 017, 019, 030 (split into press "down-" and release "up-").
